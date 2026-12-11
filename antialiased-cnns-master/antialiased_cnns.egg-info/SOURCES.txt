@@ -1,0 +1,15 @@
+LICENSE.md
+README.md
+setup.py
+antialiased_cnns/__init__.py
+antialiased_cnns/alexnet.py
+antialiased_cnns/blurpool.py
+antialiased_cnns/densenet.py
+antialiased_cnns/mobilenet.py
+antialiased_cnns/resnet.py
+antialiased_cnns/util.py
+antialiased_cnns/vgg.py
+antialiased_cnns.egg-info/PKG-INFO
+antialiased_cnns.egg-info/SOURCES.txt
+antialiased_cnns.egg-info/dependency_links.txt
+antialiased_cnns.egg-info/top_level.txt
