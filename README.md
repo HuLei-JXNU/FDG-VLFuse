@@ -18,7 +18,7 @@ training and evaluation).
   the multi-modal fusion stage.
 - **SITA** (`lib/backbone.py`): Spatial Image Text Attention.
 - **VLSEM-PWAM** fusion (`lib/backbone.py`): multi-scale vision-language
-  enhancement fused with the pyramid attention module.
+  enhancement fused with pixel-word cross-modal attention.
 
 The model is exposed through `lib/segmentation.py` as `lavt` and `lavt_one`.
 The default configuration (`lavt_one`) keeps the BERT text encoder inside the
