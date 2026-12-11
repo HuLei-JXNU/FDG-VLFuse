@@ -372,6 +372,6 @@ if __name__ == "__main__":
     parser = get_parser()
     args = parser.parse_args()
     if args.local_rank == 0:
-        wandb.init(project="flanet_2080")
+        wandb.init(project="fdg-vlfuse")
     print('Image size: {}'.format(str(args.img_size)))
     main(args)
