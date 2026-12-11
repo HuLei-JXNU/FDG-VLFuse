@@ -173,7 +173,7 @@ Checkpoints are written to `--output-dir`:
 
 ### Weights & Biases
 
-`train.py` initializes W&B (project `flanet_2080`) at startup. Configure your
+`train.py` initializes W&B (project `FDG-VLFuse`) at startup. Configure your
 own credentials before running:
 
 ```bash
