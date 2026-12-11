@@ -1,7 +1,7 @@
 import argparse
 
 def get_parser():
-    parser = argparse.ArgumentParser(description='FIANet training and testing')
+    parser = argparse.ArgumentParser(description='FDG-VLfuse training and testing')
     parser.add_argument('--amsgrad', action='store_true',
                         help='if true, set amsgrad to True in an Adam or AdamW optimizer.')
     parser.add_argument('-b', '--batch-size', default=4, type=int)
@@ -22,7 +22,7 @@ def get_parser():
                                                   'where a, b, c, and d refer to the numbers of heads in stage-1,'
                                                   'stage-2, stage-3, and stage-4 PWAMs')
     parser.add_argument('--model', default='lavt_one', help='model: lavt, lavt_one')
-    parser.add_argument('--model_id', default='FIANet', help='name to identify the model')
+    parser.add_argument('--model_id', default='FDG-VLfuse', help='name to identify the model')
     parser.add_argument('--output-dir', default='./checkpoints/', help='path where to save checkpoint weights')
     parser.add_argument('--pin_mem', action='store_true',
                         help='If true, pin memory when using the data loader.')
@@ -30,7 +30,7 @@ def get_parser():
                         help='path to pre-trained Swin backbone weights')
     parser.add_argument('--print-freq', default=10, type=int, help='print frequency')
     parser.add_argument('--refer_data_root', default='E:/dataset/RefSegRS', help='REFER dataset root directory')
-    parser.add_argument('--resume', default='checkpoints/model_best_FIANet.pth', help='resume from checkpoint')
+    parser.add_argument('--resume', default='checkpoints/model_best_FDG-VLfuse.pth', help='resume from checkpoint')
     parser.add_argument('--split', default='test', help='only used when testing')
     parser.add_argument('--splitBy', default='unc', help='change to umd or google when the datasset is G-Ref (RefCOCOg)')
     parser.add_argument('--swin_type', default='base',
